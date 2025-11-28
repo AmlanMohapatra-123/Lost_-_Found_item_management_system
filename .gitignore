@@ -1,0 +1,29 @@
+# Node modules
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# OS/System files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+*.code-workspace
+
+# PHP specific
+vendor/
+.env
+.env.*
+
+# Cache
+cache/
+*.cache
+
+# Composer
+composer.phar
+
+# Misc
+*.tmp
